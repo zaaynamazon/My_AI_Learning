@@ -1,0 +1,22 @@
+from openai import OpenAI
+from dotenv import load_dotenv
+import os
+load_dotenv()
+
+
+client = OpenAI(
+    base_url=os.getenv("BASE_URL"),
+    api_key=os.getenv("API_KEY")
+)  
+
+
+response = client.embeddings.create(
+    model=os.getenv("MODEL_EMBED"),
+    input="Python is a good language for AI and ML. It has a rich ecosystem of libraries and frameworks that make it easy to build and deploy AI models."
+    )
+ 
+embedding = response.data[0].embedding
+print("Embedding vector:", embedding)
+print("------------------------------")
+print(response.data[0])
+print("Embedding vector length:", len(embedding))
