@@ -16,6 +16,8 @@ e. read file
 
 Add additional ways to connect to Weather API
 
+below are the steps in the MCP server
+
 
 
 
