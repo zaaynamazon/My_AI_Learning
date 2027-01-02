@@ -4,8 +4,6 @@ import secrets, string
 def get_current_time():
     return datetime.now().strftime("%d-%m-%y %H:%M:%S %p")
 
-
-
 def roll_dice():
     return random.randint(1, 6)
 
